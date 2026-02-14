@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="ADF.css">
+
+</head>
+<body>
+    
+<title>زر منبثق</title>
+  <style>
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropbtn {
+      background-color: #007bff;
+      color: white;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f9f9f9;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border-radius: 5px;
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: black;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ddd;
+    }
+
+    .show {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<div class="dropdown">
+  <button onclick="toggleMenu()" class="dropbtn">القائمة ☰</button>
+  <div id="myDropdown" class="dropdown-content">
+    <a href="index.html"> الصفحة الرئيسية</a>
+    <a href="WOD.html"> الإنشطه</a>
+    <a href="FOH.html"> المدربين</a>
+ <a href="GF.html"> التسجيل</a>
+ <a href="ZS.html"> الأعدادات</a>
+  </div>
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("myDropdown").classList.toggle("show");
+}
+</script>
+
+
+<title>جدول المدربين</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background: #f5f5f5;
+      direction: rtl;
+      text-align: center;
+    }
+    table {
+      width: 90%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+    }
+    th {
+      background: #007b5e;
+      color: #fff;
+    }
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+    .sport {
+      font-weight: bold;
+      color: #007b5e;
+    }
+  </style>
+</head>
+<body>
+  <h2>جدول المدربين</h2>
+  <table>
+    <tr>
+      <th>الرياضة</th>
+      <th>مدرب الرجال</th>
+      <th>مدربة السيدات</th>
+    </tr>
+    <tr>
+      <td class="sport">كرة القدم</td>
+      <td>احمد حامد</td>
+      <td>ملاك مصطفي</td>
+    </tr>
+    <tr>
+      <td class="sport">السباحة</td>
+      <td>احمد مصعب</td>
+      <td>لينا يوسف</td>
+    </tr>
+    <tr>
+      <td class="sport">الجيم</td>
+      <td>شمس المزاد</td>
+      <td>ايه عبدالله</td>
+    </tr>
+    <tr>
+      <td class="sport">كرة السلة</td>
+      <td>انور حسن</td>
+      <td>مناسك محمد</td>
+    </tr>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

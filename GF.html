@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="ADF.css">
+
+</head>
+<body>
+    
+<title>زر منبثق</title>
+  <style>
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropbtn {
+      background-color: #007bff;
+      color: white;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f9f9f9;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border-radius: 5px;
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: black;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ddd;
+    }
+
+    .show {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<div class="dropdown">
+  <button onclick="toggleMenu()" class="dropbtn">القائمة ☰</button>
+  <div id="myDropdown" class="dropdown-content">
+    <a href="index.html"> الصفحة الرئيسية</a>
+    <a href="WOD.html"> الإنشطه</a>
+    <a href="FOH.html"> المدربين</a>
+ <a href="GF.html"> التسجيل</a>
+ <a href="ZS.html"> الأعدادات</a>
+  </div>
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("myDropdown").classList.toggle("show");
+}
+</script>
+
+
+<title>نموذج تسجيل </title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background: #f5f5f5;
+      direction: rtl;
+      text-align: center;
+    }
+    form {
+      width: 80%;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 95%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    button {
+      background: #007b5e;
+      color: #fff;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #005f46;
+    }
+  </style>
+</head>
+<body>
+  <h2>نموذج تسجيل </h2>
+  <form>
+    <label>الاسم الكامل</label>
+    <input type="text" name="fullname" placeholder="أدخل الاسم الكامل" required>
+
+    <label>العمر</label>
+    <input type="number" name="age" placeholder="أدخل العمر" required>
+
+    <label>الجنس</label>
+    <select name="gender" required>
+      <option value="">اختر</option>
+      <option value="male">رجال</option>
+      <option value="female">سيدات</option>
+    </select>
+
+    <label>الرياضة</label>
+    <select name="sport" required>
+      <option value="">اختر الرياضة</option>
+      <option value="football">كرة القدم</option>
+      <option value="swimming">السباحة</option>
+      <option value="gym">الجيم</option>
+      <option value="basketball">كرة السلة</option>
+    </select>
+
+    <label>البريد الإلكتروني</label>
+    <input type="email" name="email" placeholder="أدخل البريد الإلكتروني" required>
+
+    <label>رقم الهاتف</label>
+    <input type="tel" name="phone" placeholder="أدخل رقم الهاتف" required>
+
+    <button type="submit">تسجيل</button>
+  </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

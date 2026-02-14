@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="ADF.css">
+
+</head>
+<body>
+    
+
+
+<!-- شعار النادي -->
+<header class="club-header">
+  <img src="+LL/sssdd.jpeg" alt="شعار نادي السودان الرياضي" class="club-logo">
+  <h1>نادي السودان الرياضي</h1>
+</header>
+
+
+
+
+
+<title>زر منبثق</title>
+  <style>
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropbtn {
+      background-color: #007bff;
+      color: white;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f9f9f9;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      border-radius: 5px;
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: black;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ddd;
+    }
+
+    .show {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<div class="dropdown">
+  <button onclick="toggleMenu()" class="dropbtn">القائمة ☰</button>
+  <div id="myDropdown" class="dropdown-content">
+    <a href="index.html"> الصفحة الرئيسية</a>
+    <a href="WOD.html"> الإنشطه</a>
+    <a href="FOH.html"> المدربين</a>
+ <a href="GF.html"> التسجيل</a>
+ <a href="ZS.html"> الأعدادات</a>
+  </div>
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("myDropdown").classList.toggle("show");
+}
+</script>
+
+<!-- قسم من نحن -->
+<section class="about-us">
+  <div class="about-container">
+    <h2>من نحن</h2>
+    <p>
+      نحن <strong>نادي السودان الرياضي</strong>، نسعى إلى تعزيز الروح الرياضية
+      وتقديم بيئة متكاملة لممارسة الأنشطة الرياضية والاجتماعية. هدفنا هو بناء
+      مجتمع صحي، متعاون، ومليء بالطاقة الإيجابية.
+    </p>
+  </div>
+</section>
+
+<!-- index.html -->
+<div class="images">
+  <img src="+LL/SSDDDDD.jpeg" alt="صورة 1">
+  <img src="+LL/k4.jpeg" alt="صورة 2">
+</div>
+
+<!-- قسم رؤية وأهداف النادي -->
+<section class="vision-section">
+  <div class="vision-container">
+    <h2>رؤيتنا وأهدافنا</h2>
+    <p>
+      نسعى في <strong>نادي السودان الرياضي</strong> إلى أن نكون الوجهة الأولى
+      لممارسة الأنشطة الرياضية والاجتماعية، من خلال توفير بيئة آمنة، حديثة،
+      ومتكاملة. أهدافنا هي:
+    </p>
+    <ul>
+      <li>تعزيز الروح الرياضية والتعاون بين الأعضاء.</li>
+      <li>تطوير المواهب الرياضية ودعم الفرق المحلية.</li>
+      <li>تنظيم فعاليات اجتماعية وثقافية تعزز التواصل المجتمعي.</li>
+      <li>نشر الوعي الصحي وتشجيع أسلوب حياة نشط.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- قسم مواقع التواصل الاجتماعي -->
+<section class="social-section">
+  <h2>تابعونا على مواقع التواصل</h2>
+  <div class="social-icons">
+    <a href="https://www.facebook.com" target="_blank">
+      <img src="+LL/FF.jpeg" alt="فيسبوك">
+    </a>
+    <a href="https://wa.me/201234567890" target="_blank">
+      <img src="+LL/WW.jpeg" alt="واتساب">
+    </a>
+    <a href="https://www.instagram.com" target="_blank">
+      <img src="+LL/NN.jpeg" alt="إنستغرام">
+    </a>
+    <a href="https://www.twitter.com" target="_blank">
+      <img src="+LL/X.jpeg" alt="تويتر">
+    </a>
+  </div>
+</section>
+
+
+
+
+</body>
+</html>
